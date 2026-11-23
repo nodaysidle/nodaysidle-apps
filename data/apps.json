@@ -8,6 +8,47 @@
   },
   "apps": [
     {
+      "id": "scratch-pad",
+      "name": "Scratch Pad",
+      "slug": "scratch-pad",
+      "version": "v0.1.0",
+      "released": "2026-11-23",
+      "pitch": "One always-available note for Arch Linux and Hyprland, saved as you type.",
+      "description": "A single note that opens with the cursor ready, with no header and no window decorations, so Hyprland draws the border and the note fills its tile. It recolours live when you switch the Omarchy theme and renders at the same pixel size as your terminal. Nothing leaves your machine.",
+      "features": [
+        "Saved after 5 seconds of idle, when the window loses focus and when it closes",
+        "Follows the active Omarchy theme live, with no restart",
+        "Renders at the font size of your default terminal (Ghostty, Alacritty, kitty or foot)",
+        "Open a text file into the note, or save it as Markdown with a name from its first line and the date",
+        "Find with next and previous match, indent that keeps undo, copy the whole note",
+        "Single instance: launching it again focuses the open window"
+      ],
+      "platforms": [
+        "Linux x86_64 (Arch / Wayland / Hyprland)"
+      ],
+      "licence": "No licence specified",
+      "repo": "https://github.com/nodaysidle/scratch-pad",
+      "release": "https://github.com/nodaysidle/scratch-pad/releases/tag/v0.1.0",
+      "sums": "https://github.com/nodaysidle/scratch-pad/releases/download/v0.1.0/scratch-pad-0.1.0-linux-x86_64.tar.gz.sha256",
+      "notes": {
+        "linux": "Extract the tar.gz and run ./scratch-pad. It needs webkit2gtk-4.1 and gtk3 installed. For the launcher entry and icon, clone the repo and run ./scripts/package_linux.sh --install-binary."
+      },
+      "downloads": [
+        {
+          "label": ".tar.gz",
+          "platform": "Linux x86_64",
+          "filename": "scratch-pad-0.1.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/nodaysidle/scratch-pad/releases/download/v0.1.0/scratch-pad-0.1.0-linux-x86_64.tar.gz",
+          "size": 5084672,
+          "sha256": "d6bf7882a3cedc7e04dfdc286c1b5898672a05162806114af15d89add96e55a7"
+        }
+      ],
+      "kind": "download",
+      "icon": "/assets/icons/scratch-pad.webp",
+      "githubDescription": "One always-available note for Arch Linux and Hyprland: Tauri 2, follows the Omarchy theme and terminal font live, autosaves, no network.",
+      "showFrom": "2026-11-23T08:00:00+01:00"
+    },
+    {
       "id": "neuralcanvas",
       "name": "NeuralCanvas",
       "slug": "neural-canvas",
