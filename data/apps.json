@@ -11,16 +11,16 @@
       "id": "scratch-pad",
       "name": "Scratch Pad",
       "slug": "scratch-pad",
-      "version": "v0.1.0",
-      "released": "2026-11-23",
+      "version": "v0.2.1",
+      "released": "2026-11-24",
       "pitch": "One always-available note for Arch Linux and Hyprland, saved as you type.",
-      "description": "A single note that opens with the cursor ready, with no header and no window decorations, so Hyprland draws the border and the note fills its tile. It recolours live when you switch the Omarchy theme and renders at the same pixel size as your terminal. Nothing leaves your machine.",
+      "description": "A single note that opens with the cursor ready, with no header and no window decorations, so Hyprland draws the border and the note fills its tile. The bar shows only the save state and four shortcut keys. It recolours live when you switch the Omarchy theme and renders at the same pixel size as your terminal. Nothing leaves your machine.",
       "features": [
-        "Saved after 5 seconds of idle, when the window loses focus and when it closes",
+        "Saved after 10 seconds of idle, when the window loses focus and when it closes; Ctrl+S saves at once",
         "Follows the active Omarchy theme live, with no restart",
         "Renders at the font size of your default terminal (Ghostty, Alacritty, kitty or foot)",
-        "Open a text file into the note, or save it as Markdown with a name from its first line and the date",
-        "Find with next and previous match, indent that keeps undo, copy the whole note",
+        "Open a text file into the note (Ctrl+Z brings the old note back), or export it as Markdown with a name from its first line and the date",
+        "Find that starts from the selection and jumps while you type; Enter keeps the indent and continues lists",
         "Single instance: launching it again focuses the open window"
       ],
       "platforms": [
@@ -28,19 +28,19 @@
       ],
       "licence": "No licence specified",
       "repo": "https://github.com/nodaysidle/scratch-pad",
-      "release": "https://github.com/nodaysidle/scratch-pad/releases/tag/v0.1.0",
-      "sums": "https://github.com/nodaysidle/scratch-pad/releases/download/v0.1.0/scratch-pad-0.1.0-linux-x86_64.tar.gz.sha256",
+      "release": "https://github.com/nodaysidle/scratch-pad/releases/tag/v0.2.1",
+      "sums": "https://github.com/nodaysidle/scratch-pad/releases/download/v0.2.1/scratch-pad-0.2.1-linux-x86_64.tar.gz.sha256",
       "notes": {
-        "linux": "Extract the tar.gz and run ./scratch-pad. It needs webkit2gtk-4.1 and gtk3 installed. For the launcher entry and icon, clone the repo and run ./scripts/package_linux.sh --install-binary."
+        "linux": "Extract the tar.gz and run ./scratch-pad-0.2.1/install.sh: it installs the binary, icon and launcher entry under ~/.local without root (--uninstall removes them). It needs Wayland, glibc 2.39 or newer, webkit2gtk-4.1 and gtk3."
       },
       "downloads": [
         {
           "label": ".tar.gz",
           "platform": "Linux x86_64",
-          "filename": "scratch-pad-0.1.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/nodaysidle/scratch-pad/releases/download/v0.1.0/scratch-pad-0.1.0-linux-x86_64.tar.gz",
-          "size": 5084672,
-          "sha256": "d6bf7882a3cedc7e04dfdc286c1b5898672a05162806114af15d89add96e55a7"
+          "filename": "scratch-pad-0.2.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/nodaysidle/scratch-pad/releases/download/v0.2.1/scratch-pad-0.2.1-linux-x86_64.tar.gz",
+          "size": 5083352,
+          "sha256": "e476abaa403a581d7dd662aca663d9bbfe3b604823f1f4aadb45e0b69dd724eb"
         }
       ],
       "kind": "download",
