@@ -412,7 +412,7 @@
       "id": "nodaysrammar",
       "name": "nodaysrammar",
       "slug": "nodaysrammar",
-      "version": "v1.1.0",
+      "version": "v1.1.1",
       "released": "2026-10-09",
       "pitch": "Multilingual grammar and spell checker for English, Italian, and Slovenian: DeepSeek with your own API key, local checker as fallback, zero telemetry.",
       "description": "With your DeepSeek API key saved in Settings, the text you are checking is sent to DeepSeek (api.deepseek.com). Without a key, or when DeepSeek fails, the built-in local checker takes over: ~35k-word dictionaries, grammar rules, and a small JS classifier. No analytics or telemetry; settings sync via Chrome Sync. Permissions: storage, plus access to api.deepseek.com. Sideload from the release zip: not on the Chrome Web Store.",
@@ -428,7 +428,7 @@
       ],
       "licence": "MIT",
       "repo": "https://github.com/nodaysidle/nodaysrammar",
-      "release": "https://github.com/nodaysidle/nodaysrammar/releases/tag/v1.1.0",
+      "release": "https://github.com/nodaysidle/nodaysrammar/releases/tag/v1.1.1",
       "notes": {
         "chrome": "Unzip, open chrome://extensions, enable Developer mode, Load unpacked, pick the unzipped folder. Works in Helium, Chrome, Brave, and Edge."
       },
@@ -436,10 +436,10 @@
         {
           "label": ".zip",
           "platform": "Chrome / Chromium (MV3)",
-          "filename": "NODAYSIDLE-nodaysrammar-1.1.0-chrome.zip",
-          "url": "https://github.com/nodaysidle/nodaysrammar/releases/download/v1.1.0/NODAYSIDLE-nodaysrammar-1.1.0-chrome.zip",
-          "size": 3282341,
-          "sha256": "31847c4937e81291cba8386cd92935aff3361bf28d8246a6d60bc9be5a570f1c"
+          "filename": "NODAYSIDLE-nodaysrammar-1.1.1-chrome.zip",
+          "url": "https://github.com/nodaysidle/nodaysrammar/releases/download/v1.1.1/NODAYSIDLE-nodaysrammar-1.1.1-chrome.zip",
+          "size": 3282396,
+          "sha256": "3e96ac16ee25f99e9ff62087418411af1e840d0bb4b9f00f790754049a1ffed2"
         }
       ],
       "kind": "download",
