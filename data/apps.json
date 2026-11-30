@@ -430,7 +430,7 @@
       "repo": "https://github.com/nodaysidle/nodaysrammar",
       "release": "https://github.com/nodaysidle/nodaysrammar/releases/tag/v1.1.0",
       "notes": {
-        "chrome": "Unzip, open chrome://extensions, enable Developer mode, Load unpacked, pick the unzipped folder. Works in Chrome, Brave, and Edge."
+        "chrome": "Unzip, open chrome://extensions, enable Developer mode, Load unpacked, pick the unzipped folder. Works in Helium, Chrome, Brave, and Edge."
       },
       "downloads": [
         {
