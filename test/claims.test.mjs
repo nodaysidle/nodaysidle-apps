@@ -54,3 +54,11 @@ test('check script logic: unreachable repos are not a clean pass', async () => {
   assert.deepEqual(summarise({ warnings: [], unreachable: [] }), { exitCode: 0, message: 'Claim check clean.' });
   assert.equal(summarise({ warnings: ['x'], unreachable: ['r'] }).exitCode, 1);
 });
+
+test('githubToken prefers the environment, then the gh login, then stays unsigned', async () => {
+  const { githubToken } = await import('../lib/claims.mjs');
+  assert.equal(githubToken({ GITHUB_TOKEN: ' env-token ' }, () => 'gh-token'), 'env-token');
+  assert.equal(githubToken({ GH_TOKEN: 'gh-env' }, () => 'gh-token'), 'gh-env');
+  assert.equal(githubToken({}, () => 'gh-token\n'), 'gh-token');
+  assert.equal(githubToken({}, () => { throw new Error('gh not installed'); }), '');
+});
