@@ -372,39 +372,48 @@
       "id": "browser-linux",
       "name": "NODAYSIDLE Browser for Linux",
       "slug": "nodaysidle-browser-linux",
-      "version": "v0.2.1",
+      "version": "v0.4.0",
       "released": "2026-10-17",
-      "pitch": "A quiet, native Linux browser for focused browsing.",
-      "description": "Minimal chrome and native WebKit pages: Rust, GTK 3 and WebKitGTK 4.1, no Electron runtime, no application telemetry. One Linux x86_64 AppImage with GTK 3 and WebKitGTK 4.1 bundled inside.",
+      "pitch": "A quiet, native browser for Omarchy (Arch, Wayland, Hyprland).",
+      "description": "Qt 6 Quick around a QtWebEngine (Chromium) page, running as a pure Wayland client, with no telemetry. Saved passwords are encrypted on your machine with a key kept in the desktop keyring. Two optional assistants send page text to DeepSeek or TypeSafe only when you press a button, using your own API keys. The Qt and QtWebEngine runtime is not bundled, so the downloads are small.",
       "features": [
-        "Native GTK 3 chrome backed by WebKitGTK 4.1",
-        "Multi-tab browsing, in-page find, downloads",
-        "Multiple windows sharing one profile (Ctrl+N or --new-window)",
-        "Hyprland corner inset matching decoration:rounding (0 when tiled, maximized, or fullscreen)",
-        "Local-first history and cookies (0600 permissions)"
+        "Tabs restored after a restart, find in page, zoom, print to PDF, and a download shelf that asks before saving",
+        "Password vault (AES-256-GCM, key in the desktop keyring) that fills only after you click, never over plain http except on your own machine",
+        "Import bookmarks and history from Chromium- and Firefox-family browsers, and passwords from the Chromium family or a CSV export",
+        "Built-in ad and tracker blocker",
+        "Ask this page (DeepSeek) and Scam check (TypeSafe), each with your own key, sending nothing until you ask",
+        "Colors follow the current Omarchy theme live; corner radius follows Hyprland's decoration:rounding"
       ],
       "platforms": [
-        "Linux x86_64"
+        "Linux x86_64 (Arch / Wayland / Hyprland)"
       ],
-      "licence": "No licence specified",
+      "licence": "MIT",
       "repo": "https://github.com/nodaysidle/nodaysidle-browser-linux",
-      "release": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.2.1",
+      "release": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.4.0",
       "notes": {
-        "linux": "chmod +x the AppImage, then run it. GTK 3 and WebKitGTK 4.1 are bundled inside, so nothing else needs installing."
+        "linux": "Install the Arch package with sudo pacman -U nodaysidle-browser-0.4.0-1-x86_64.pkg.tar.zst so it shows in the Omarchy launcher, or extract the tarball (binary, launcher entry, icon, fish completions). Both need qt6-base, qt6-declarative, qt6-webengine, qt6-wayland, openssl and libsecret, plus a Secret Service keyring such as gnome-keyring for saved passwords."
       },
       "downloads": [
         {
-          "label": ".AppImage",
+          "label": ".pkg.tar.zst",
           "platform": "Linux x86_64",
-          "filename": "nodaysidle-browser-bundled-x86_64.AppImage",
-          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.2.1/nodaysidle-browser-bundled-x86_64.AppImage",
-          "size": 91916792,
-          "sha256": "4fa962df7cc6cd405de863289b17436dfae57a8321491a580939f204db31c7a6"
+          "filename": "nodaysidle-browser-0.4.0-1-x86_64.pkg.tar.zst",
+          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.4.0/nodaysidle-browser-0.4.0-1-x86_64.pkg.tar.zst",
+          "size": 185164,
+          "sha256": "7c9879a89510f422449249563c5a42b9f10ff02412a26de37b88e21592e7dc12"
+        },
+        {
+          "label": ".tar.gz",
+          "platform": "Linux x86_64",
+          "filename": "nodaysidle-browser-0.4.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.4.0/nodaysidle-browser-0.4.0-linux-x86_64.tar.gz",
+          "size": 166155,
+          "sha256": "ea474dfb21cf374af408405e3a770c87222c8e4e6bc49305444eaa0529b578ef"
         }
       ],
       "kind": "download",
       "icon": "/assets/icons/browser-linux.webp",
-      "githubDescription": "Native Linux WebKitGTK browser in Rust—focused browsing, local-first, no telemetry.",
+      "githubDescription": "Native Qt 6 browser for Omarchy: Chromium engine, pure Wayland, encrypted local password vault, import from other browsers, no telemetry.",
       "showFrom": "2026-10-17T17:30:00+02:00",
       "shortName": "Browser"
     },
@@ -451,40 +460,49 @@
       "id": "kurek",
       "name": "Kurek",
       "slug": "kureksistant",
-      "version": "v0.2.1",
+      "version": "v0.2.6",
       "released": "2026-10-14",
       "pitch": "A voice assistant daemon for Arch and Hyprland.",
       "description": "Middle-click to summon, say what you need, and it acts and answers out loud. Requires your own DeepSeek and xAI API keys. Derived from FatihMakes' JARVIS under CC BY-NC 4.0 (non-commercial).",
       "features": [
-        "25 tools, summoned by a small C trigger over a Unix socket",
-        "Local faster-whisper speech-to-text and streaming voice replies",
+        "28 tool modules, summoned by a small C trigger over a Unix socket",
+        "Speech-to-text through OpenRouter Whisper or Deepgram when a key is set, local faster-whisper otherwise; replies spoken with xAI Grok voice",
         "Screen vision and a systemd user service",
-        "~450MB peak RAM observed with Whisper loaded",
-        "Voice control of your PC, including remotely from an Android app over Tailscale (token-authenticated, opt-in with KUREK_REMOTE_BIND=tailscale)"
+        "Opt-in camera watcher: detects vehicles on a local RTSP camera on the CPU and alerts once",
+        "Voice control of your PC, including remotely from the Kurek Remote Android app over Tailscale (token-authenticated, opt-in with KUREK_REMOTE_BIND=tailscale)"
       ],
       "platforms": [
-        "Linux x86_64 (Arch / Hyprland)"
+        "Linux x86_64 (Arch / Hyprland)",
+        "Android (Kurek Remote)"
       ],
       "licence": "CC BY-NC 4.0",
       "repo": "https://github.com/nodaysidle/kureksistant",
-      "release": "https://github.com/nodaysidle/kureksistant/releases/tag/v0.2.1",
-      "sums": "https://github.com/nodaysidle/kureksistant/releases/download/v0.2.1/SHA256SUMS.txt",
+      "release": "https://github.com/nodaysidle/kureksistant/releases/tag/v0.2.6",
+      "sums": "https://github.com/nodaysidle/kureksistant/releases/download/v0.2.6/SHA256SUMS.txt",
       "notes": {
-        "linux": "Extract the tarball, run ./install_linux.sh (it prints any pacman packages you need), then bind ~/.local/bin/kurek-trigger toggle in Hyprland. Requires your own DeepSeek and xAI API keys."
+        "linux": "Extract the tarball, run ./install_linux.sh (it prints any pacman packages you need), then bind ~/.local/bin/kurek-trigger toggle in Hyprland. Requires your own DeepSeek and xAI API keys. Kurek Remote for Android ships as a debug APK in the same release."
       },
       "downloads": [
         {
           "label": ".tar.gz",
           "platform": "Linux x86_64 (Arch / Hyprland)",
-          "filename": "kureksistant-v0.2.1-linux-x86_64.tar.gz",
-          "url": "https://github.com/nodaysidle/kureksistant/releases/download/v0.2.1/kureksistant-v0.2.1-linux-x86_64.tar.gz",
-          "size": 3623852,
-          "sha256": "8b3a7a6ec36795d6651a3b38d36b62f5dc1590a5a17abe1a3604ecf8c7a96b33"
+          "filename": "kureksistant-v0.2.6-linux-x86_64.tar.gz",
+          "url": "https://github.com/nodaysidle/kureksistant/releases/download/v0.2.6/kureksistant-v0.2.6-linux-x86_64.tar.gz",
+          "size": 4773748,
+          "sha256": "aa18f04fd1dd6754e70b369c0ef5da391d9923ccc6ac1658761fc71bb1a52c00"
+        },
+        {
+          "label": ".apk",
+          "platform": "Android (Kurek Remote)",
+          "filename": "kurek-remote-v0.2.6-debug.apk",
+          "url": "https://github.com/nodaysidle/kureksistant/releases/download/v0.2.6/kurek-remote-v0.2.6-debug.apk",
+          "size": 7965204,
+          "sha256": "32851025fe126e498421cb68c880c1c21f48572ab7e04b50f72997e3cd3eec4c"
         }
       ],
       "kind": "download",
       "icon": "/assets/icons/kurek.webp",
-      "githubDescription": "Autonomous, sub-second personal AI assistant for Arch Linux (Hyprland) & macOS. Features ~333MB RAM headless daemon, Middle Click   hardware summon, Muse Memory, TypeSafe Jev System One cognitive gating, DeepSeek-Flash reasoning, and xAI Grok (Sol) voice.",
+      "githubDescription": "Headless voice assistant daemon for Arch Linux (Hyprland): middle-click C trigger, Kurek Remote Android pairing over Tailscale, Muse Memory, TypeSafe Jev decisions, your own DeepSeek and xAI keys.",
       "showFrom": "2026-10-14T17:30:00+02:00"
     }
   ]
