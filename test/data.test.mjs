@@ -56,6 +56,16 @@ test('mainAssets picks one per platform', () => {
   ]);
 });
 
+test('mainAssets prefers the Arch package over the tarball', () => {
+  const browser = {
+    downloads: [
+      { label: '.tar.gz', platform: 'Linux x86_64', size: 1 },
+      { label: '.pkg.tar.zst', platform: 'Linux x86_64', size: 2 },
+    ],
+  };
+  assert.deepEqual(mainAssets(browser), [{ platform: 'Linux x86_64', label: '.pkg.tar.zst', size: 2 }]);
+});
+
 test('loadData throws naming the app on a missing pitch', async () => {
   const dir = await mkdtemp(path.join(tmpdir(), 'nds-apps-'));
   await mkdir(path.join(dir, 'data'));
