@@ -374,15 +374,15 @@
       "id": "browser-linux",
       "name": "NODAYSIDLE Browser for Linux",
       "slug": "nodaysidle-browser-linux",
-      "version": "v0.4.0",
-      "released": "2026-10-17",
+      "version": "v0.5.0",
+      "released": "2026-12-03",
       "pitch": "A quiet, native browser for Omarchy (Arch, Wayland, Hyprland).",
       "description": "Qt 6 Quick around a QtWebEngine (Chromium) page, running as a pure Wayland client, with no telemetry. Saved passwords are encrypted on your machine with a key kept in the desktop keyring. Two optional assistants send page text to DeepSeek or TypeSafe only when you press a button, using your own API keys. The Qt and QtWebEngine runtime is not bundled, so the downloads are small.",
       "features": [
-        "Tabs restored after a restart, find in page, zoom, print to PDF, and a download shelf that asks before saving",
-        "Password vault (AES-256-GCM, key in the desktop keyring) that fills only after you click, never over plain http except on your own machine",
+        "Tabs restored after a restart, a tab menu with mute, find in page, zoom, print to PDF, and a download shelf that asks before saving",
+        "Password vault (AES-256-GCM, key in the desktop keyring) that fills only the field you click or type in, on the site it was saved for, never over plain http except on your own machine",
         "Import bookmarks and history from Chromium- and Firefox-family browsers, and passwords from the Chromium family or a CSV export",
-        "Built-in ad and tracker blocker",
+        "Built-in ad and tracker blocker, with a per-site pause from the security badge",
         "Ask this page (DeepSeek) and Scam check (TypeSafe), each with your own key, sending nothing until you ask",
         "Colors follow the current Omarchy theme live; corner radius follows Hyprland's decoration:rounding"
       ],
@@ -391,26 +391,26 @@
       ],
       "licence": "MIT",
       "repo": "https://github.com/nodaysidle/nodaysidle-browser-linux",
-      "release": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.4.0",
+      "release": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.5.0",
       "notes": {
-        "linux": "Install the Arch package with sudo pacman -U nodaysidle-browser-0.4.0-1-x86_64.pkg.tar.zst so it shows in the Omarchy launcher, or extract the tarball (binary, launcher entry, icon, fish completions). Both need qt6-base, qt6-declarative, qt6-webengine, qt6-wayland, openssl and libsecret, plus a Secret Service keyring such as gnome-keyring for saved passwords."
+        "linux": "Install the Arch package with sudo pacman -U nodaysidle-browser-0.5.0-1-x86_64.pkg.tar.zst so it shows in the Omarchy launcher, or extract the tarball (binary, launcher entry, icon, fish completions). Both need qt6-base, qt6-declarative, qt6-webengine, qt6-wayland, openssl and libsecret, plus a Secret Service keyring such as gnome-keyring for saved passwords."
       },
       "downloads": [
         {
           "label": ".pkg.tar.zst",
           "platform": "Linux x86_64",
-          "filename": "nodaysidle-browser-0.4.0-1-x86_64.pkg.tar.zst",
-          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.4.0/nodaysidle-browser-0.4.0-1-x86_64.pkg.tar.zst",
-          "size": 185164,
-          "sha256": "7c9879a89510f422449249563c5a42b9f10ff02412a26de37b88e21592e7dc12"
+          "filename": "nodaysidle-browser-0.5.0-1-x86_64.pkg.tar.zst",
+          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.5.0/nodaysidle-browser-0.5.0-1-x86_64.pkg.tar.zst",
+          "size": 216196,
+          "sha256": "9fbae36ae03de5c50a4b8dfc341e4561bd298b511ecb932a53a18cd11f602d7d"
         },
         {
           "label": ".tar.gz",
           "platform": "Linux x86_64",
-          "filename": "nodaysidle-browser-0.4.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.4.0/nodaysidle-browser-0.4.0-linux-x86_64.tar.gz",
-          "size": 166155,
-          "sha256": "ea474dfb21cf374af408405e3a770c87222c8e4e6bc49305444eaa0529b578ef"
+          "filename": "nodaysidle-browser-0.5.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.5.0/nodaysidle-browser-0.5.0-linux-x86_64.tar.gz",
+          "size": 197021,
+          "sha256": "be912f206befb50799b7ce90730ee76264a2909fe8b77d2f712aabb0efc088fe"
         }
       ],
       "kind": "download",
