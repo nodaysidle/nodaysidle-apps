@@ -32,9 +32,18 @@
       "repo": "https://github.com/nodaysidle/scratch-pad",
       "release": "https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.1",
       "notes": {
-        "linux": "Build it from source. On Arch install base-devel, cmake, qt6-base, qt6-declarative, qt6-svg, qt6-wayland and xdg-desktop-portal, clone the repository, then run ./bin/build and ./scripts/install.sh. It installs the binary, icon and launcher entry under ~/.local without root (--uninstall removes them and keeps your notes)."
+        "linux": "Extract the tarball and run ./install.sh. It installs the binary, icon and launcher entry under ~/.local without root (--uninstall removes them and keeps your notes). It is built on Arch and needs qt6-base, qt6-declarative, qt6-svg, qt6-wayland and xdg-desktop-portal."
       },
-      "downloads": [],
+      "downloads": [
+        {
+          "label": ".tar.gz",
+          "platform": "Linux x86_64",
+          "filename": "scratch-pad-0.3.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/nodaysidle/scratch-pad/releases/download/v0.3.1/scratch-pad-0.3.1-linux-x86_64.tar.gz",
+          "size": 196233,
+          "sha256": "20feccf6bf4f502a63e8ec302909203264d3cd9278298cac4954f0a07c944ef3"
+        }
+      ],
       "kind": "download",
       "icon": "/assets/icons/scratch-pad.webp",
       "githubDescription": "One always-available note for Arch Linux and Hyprland: native C++20 and Qt 6, follows the Omarchy theme live, autosaves to plain Markdown files, no network.",
@@ -314,18 +323,20 @@
       "id": "browser-linux",
       "name": "NODAYSIDLE Browser for Linux",
       "slug": "nodaysidle-browser-linux",
-      "version": "v0.6.0",
-      "released": "2026-12-08",
+      "version": "v0.7.0",
+      "released": "2026-12-16",
       "pitch": "A quiet, native browser for Omarchy (Arch, Wayland, Hyprland).",
       "description": "Qt 6 Quick around a QtWebEngine (Chromium) page, running as a pure Wayland client, with no telemetry. Saved passwords are encrypted on your machine with a key kept in the desktop keyring. Two optional assistants send page text to DeepSeek or TypeSafe only when you press a button, using your own API keys. The Qt and QtWebEngine runtime is not bundled, so the downloads are small.",
       "features": [
         "Tabs restored after a restart and loaded when you first show them, a tab switcher (Ctrl+K), find in page, zoom remembered per site, print to PDF, and a download shelf that asks before saving",
+        "More than one window (Ctrl+N): move a tab or open a link in a new one, and get every window back after a restart",
         "Link hints (Alt+F): type a short label to click any link or control from the keyboard",
         "Private window (Ctrl+Shift+N) that keeps cookies and site storage in memory and records no history",
         "HTTPS-only, tracking-parameter stripping and Global Privacy Control, all on by default and switchable in Settings",
         "Password vault (AES-256-GCM, key in the desktop keyring) that fills only the field you click or type in, on the site it was saved for, never over plain http except on your own machine; includes a password generator",
         "Import bookmarks and history from Chromium- and Firefox-family browsers, and passwords from the Chromium family or a CSV export",
-        "Built-in ad and tracker blocker that also reads filter lists you drop into a folder, with a per-site pause from the security badge",
+        "Built-in ad and tracker blocker that also hides page elements, with public filter lists you can turn on in Settings, your own lists from a folder, and a per-site pause from the security badge",
+        "DevTools for the current tab (F12 or Ctrl+Shift+I), and web notifications shown by the desktop",
         "Ask this page (DeepSeek) and Scam check (TypeSafe), each with your own key, sending nothing until you ask",
         "Colors follow the current Omarchy theme live; corner radius follows Hyprland's decoration:rounding"
       ],
@@ -334,26 +345,26 @@
       ],
       "licence": "MIT",
       "repo": "https://github.com/nodaysidle/nodaysidle-browser-linux",
-      "release": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.6.0",
+      "release": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.7.0",
       "notes": {
-        "linux": "Install the Arch package with sudo pacman -U nodaysidle-browser-0.6.0-1-x86_64.pkg.tar.zst so it shows in the Omarchy launcher, or extract the tarball (binary, launcher entry, icon, fish completions). Both need qt6-base, qt6-declarative, qt6-webengine, qt6-wayland, openssl and libsecret, plus a Secret Service keyring such as gnome-keyring for saved passwords."
+        "linux": "Install the Arch package with sudo pacman -U nodaysidle-browser-0.7.0-1-x86_64.pkg.tar.zst so it shows in the Omarchy launcher, or extract the tarball (binary, launcher entry, icon, fish completions). Both need qt6-base, qt6-declarative, qt6-webengine, qt6-wayland, openssl and libsecret, plus a Secret Service keyring such as gnome-keyring for saved passwords."
       },
       "downloads": [
         {
           "label": ".pkg.tar.zst",
           "platform": "Linux x86_64",
-          "filename": "nodaysidle-browser-0.6.0-1-x86_64.pkg.tar.zst",
-          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.6.0/nodaysidle-browser-0.6.0-1-x86_64.pkg.tar.zst",
-          "size": 351181,
-          "sha256": "96bcca09e433d27efb2c62223b016d7ffe6a09c5445267b4ee91f624943c2e53"
+          "filename": "nodaysidle-browser-0.7.0-1-x86_64.pkg.tar.zst",
+          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.7.0/nodaysidle-browser-0.7.0-1-x86_64.pkg.tar.zst",
+          "size": 491731,
+          "sha256": "85f2c9451596e7182e6b81b0dd655bb34a7840a6268a32846f61abe3b7c1ac2c"
         },
         {
           "label": ".tar.gz",
           "platform": "Linux x86_64",
-          "filename": "nodaysidle-browser-0.6.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.6.0/nodaysidle-browser-0.6.0-linux-x86_64.tar.gz",
-          "size": 335542,
-          "sha256": "63851923dac32a307a20873eae926995f823a178af5856832d07809dc19a4f9a"
+          "filename": "nodaysidle-browser-0.7.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.7.0/nodaysidle-browser-0.7.0-linux-x86_64.tar.gz",
+          "size": 485983,
+          "sha256": "0b7f228e09aeb5bea44a77e1df3d3a65515975a7f485dbde5cf4c9bfb8cbfda0"
         }
       ],
       "kind": "download",
