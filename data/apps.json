@@ -192,8 +192,8 @@
       "id": "cascade",
       "name": "Cascade",
       "slug": "nodaysidle-cascade-v4",
-      "version": "v4.0.0",
-      "released": "2026-11-10",
+      "version": "v4.0.1",
+      "released": "2026-12-16",
       "pitch": "Turn one software idea into five agent-ready markdown contracts and a starter kit.",
       "description": "Write one idea and pick a locked preset. DeepSeek and TypeSafe Jev read the idea, a local compiler owns the IDs, files and five documents (PRD, ARD, TRD, TASKS, AGENTS), and Claude reviews the result and repairs what blocks an agent. Requires your own DeepSeek, TypeSafe and Anthropic API keys, kept in memory only.",
       "features": [
@@ -209,41 +209,41 @@
       ],
       "licence": "MIT",
       "repo": "https://github.com/nodaysidle/nodaysidle-cascade-v4",
-      "release": "https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/tag/v4.0.0",
+      "release": "https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/tag/v4.0.1",
       "notes": {
-        "linux": "Built for and tested on Arch with Omarchy. Install the Arch package with sudo pacman -U nodaysidle-cascade-v4-4.0.0-1-x86_64.pkg.tar.zst, the .deb with sudo apt install, or extract the tarball. All need webkit2gtk-4.1, gtk3 and openssl. Building starter kits during repair also needs the toolchain of the preset you use."
+        "linux": "Built for and tested on Arch with Omarchy. Install the Arch package with sudo pacman -U nodaysidle-cascade-v4-4.0.1-1-x86_64.pkg.tar.zst, the .deb with sudo apt install, or extract the tarball. All need webkit2gtk-4.1, gtk3 and openssl. Building starter kits during repair also needs the toolchain of the preset you use."
       },
       "downloads": [
         {
           "label": ".pkg.tar.zst",
           "platform": "Linux x86_64",
-          "filename": "nodaysidle-cascade-v4-4.0.0-1-x86_64.pkg.tar.zst",
-          "url": "https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/download/v4.0.0/nodaysidle-cascade-v4-4.0.0-1-x86_64.pkg.tar.zst",
-          "size": 4916600,
-          "sha256": "45d1d6bcf71eead6d83d5fa5599157ff4668d0f29ef9c2521a3aaa6909346a5b"
+          "filename": "nodaysidle-cascade-v4-4.0.1-1-x86_64.pkg.tar.zst",
+          "url": "https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/download/v4.0.1/nodaysidle-cascade-v4-4.0.1-1-x86_64.pkg.tar.zst",
+          "size": 4918573,
+          "sha256": "3c5526f6cfdeeb8cd245a85a8c7ae69eb25d3560b398c6ef5c043479f27f72ff"
         },
         {
           "label": ".tar.gz",
           "platform": "Linux x86_64",
-          "filename": "nodaysidle-cascade-v4-4.0.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/download/v4.0.0/nodaysidle-cascade-v4-4.0.0-linux-x86_64.tar.gz",
-          "size": 5356477,
-          "sha256": "0762ea0d89a9b951e0b67f93de7f2c0826b5402e704adaf9eb55ee938abf8fab"
+          "filename": "nodaysidle-cascade-v4-4.0.1-linux-x86_64.tar.gz",
+          "url": "https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/download/v4.0.1/nodaysidle-cascade-v4-4.0.1-linux-x86_64.tar.gz",
+          "size": 5373449,
+          "sha256": "1194e74895ef3b471901e3c4a695f8501d67f049bd0f92fed5a82282e4bba47b"
         },
         {
           "label": ".deb",
           "platform": "Linux x86_64",
-          "filename": "nodaysidle-cascade-v4_4.0.0_amd64.deb",
-          "url": "https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/download/v4.0.0/nodaysidle-cascade-v4_4.0.0_amd64.deb",
-          "size": 5492492,
-          "sha256": "10b8a557e5b455ed2f6e593a0932b1d1a8f0436cfac2cbac8ba1d456a1ad088f"
+          "filename": "nodaysidle-cascade-v4_4.0.1_amd64.deb",
+          "url": "https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/download/v4.0.1/nodaysidle-cascade-v4_4.0.1_amd64.deb",
+          "size": 5526750,
+          "sha256": "6f9a0b0e382e7453a1c7cde9b7b7a5a94a8c036bedfd6ecaed4d271a4fb79875"
         }
       ],
       "kind": "download",
       "icon": "/assets/icons/cascade.webp",
       "githubDescription": "Cascade V4: compile one software idea + locked preset into 5 agent-ready contracts & starter kit, verified by a Claude Sonnet 5.5 review/repair/build loop.",
       "showFrom": "2026-10-17T17:30:00+02:00",
-      "sums": "https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/download/v4.0.0/SHA256SUMS"
+      "sums": "https://github.com/nodaysidle/nodaysidle-cascade-v4/releases/download/v4.0.1/SHA256SUMS"
     },
     {
       "id": "sonora",
