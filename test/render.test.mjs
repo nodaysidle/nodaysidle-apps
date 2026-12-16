@@ -164,3 +164,12 @@ test('a download from an older release gets its own link', () => {
   assert.match(html, /<a class="src" href="https:\/\/github\.com\/nodaysidle\/nodaysidle-cascade-v3\/releases\/tag\/v3\.1\.0">macOS \.dmg v3\.1\.0 on GitHub<\/a>/);
   assert.match(html, /\.dmg \(v3\.1\.0\) 1 B/);
 });
+
+test('a release without files says build from source, not download', () => {
+  const pad = { ...kurek, id: 'scratch-pad', name: 'Scratch Pad', version: 'v0.3.1', released: '2026-12-01', release: 'https://github.com/nodaysidle/scratch-pad/releases/tag/v0.3.1', platforms: ['Linux x86_64 (Arch / Wayland / Hyprland)'], downloads: [] };
+  const html = renderAppPage(site, pad, 0, [pad]);
+  assert.match(html, /<a class="btn" href="https:\/\/github\.com\/nodaysidle\/scratch-pad\/releases\/tag\/v0\.3\.1">Get v0\.3\.1 on GitHub<\/a>/);
+  assert.match(html, /<dt>Install<\/dt><dd>Build from source<\/dd>/);
+  assert.doesNotMatch(html, /Download/);
+  assert.doesNotMatch(html, /checksums/);
+});

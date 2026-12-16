@@ -16,7 +16,7 @@ async function buildInto(opts) {
 
 test('writes index and one page per visible app', async () => {
   const { outDir } = await buildInto({ now: new Date('2026-10-25T12:00:00Z'), showAll: false });
-  assert.match(await readFile(path.join(outDir, 'index.html'), 'utf8'), /Nine apps shipped\./);
+  assert.match(await readFile(path.join(outDir, 'index.html'), 'utf8'), /Eight apps shipped\./);
   for (const id of ['kurek', 'sonora', 'f1-telemetry-pro', 'ai-rules-builder']) {
     assert.ok(await exists(path.join(outDir, 'apps', id, 'index.html')), id);
   }
@@ -29,7 +29,7 @@ test('future app has no page in production build', async () => {
   assert.equal(await exists(path.join(outDir, 'apps', 'f1-telemetry-pro')), false);
   const home = await readFile(path.join(outDir, 'index.html'), 'utf8');
   assert.doesNotMatch(home, /F1 Telemetry Pro/);
-  assert.match(home, /Six apps shipped\./);
+  assert.match(home, /Five apps shipped\./);
 });
 
 test('build succeeds when GitHub is unreachable', async () => {
