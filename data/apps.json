@@ -436,7 +436,7 @@
       "release": "https://github.com/nodaysidle/kureksistant/releases/tag/v0.2.6",
       "sums": "https://github.com/nodaysidle/kureksistant/releases/download/v0.2.6/SHA256SUMS.txt",
       "notes": {
-        "linux": "Extract the tarball, run ./install_linux.sh (it prints any pacman packages you need), then bind ~/.local/bin/kurek-trigger toggle in Hyprland. Requires your own DeepSeek and OpenRouter API keys. For the Altair voice in v0.2.6 set KUREK_TTS_VOICE=altair in .env; v0.2.6 calls x.ai directly only if you also set an xAI key. Kurek Remote for Android ships as a debug APK in the same release."
+        "linux": "Extract the tarball, run ./install_linux.sh (it prints any pacman packages you need), then bind ~/.local/bin/kurek-trigger toggle in Hyprland. Requires your own DeepSeek and OpenRouter API keys. Voice is Altair via OpenRouter (x.ai support was removed in v0.3.0). Kurek Remote for Android ships as a debug APK in the same release."
       },
       "downloads": [
         {
