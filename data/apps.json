@@ -384,7 +384,7 @@
       ],
       "kind": "download",
       "icon": "/assets/icons/kurek.webp",
-      "githubDescription": "Headless voice assistant daemon for Arch Linux (Hyprland): middle-click trigger, Kurek Remote Android pairing over Tailscale, memory that cannot drift, your own DeepSeek and OpenRouter keys.",
+      "githubDescription": "Headless voice assistant daemon for Arch Linux (Hyprland): middle-click trigger, Kurek Remote Android pairing over Tailscale, an owner-approved memory ledger, your own DeepSeek and OpenRouter keys.",
       "showFrom": "2026-10-14T17:30:00+02:00"
     }
   ]
