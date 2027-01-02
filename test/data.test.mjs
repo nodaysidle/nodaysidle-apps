@@ -41,17 +41,17 @@ test('visibleApps sorts newest first', () => {
 });
 
 test('mainAssets picks one per platform', () => {
-  const sonora = {
+  const multi = {
     downloads: [
-      { label: '.dmg', platform: 'macOS Apple Silicon', size: 1 },
-      { label: '.app.tar.gz', platform: 'macOS Apple Silicon', size: 2 },
+      { label: '.zip', platform: 'Chrome / Chromium (MV3)', size: 1 },
       { label: '.AppImage', platform: 'Linux x86_64', size: 3 },
       { label: '.deb', platform: 'Linux x86_64', size: 4 },
       { label: '.rpm', platform: 'Linux x86_64', size: 5 },
+      { label: '.tar.gz', platform: 'Linux x86_64', size: 6 },
     ],
   };
-  assert.deepEqual(mainAssets(sonora), [
-    { platform: 'macOS Apple Silicon', label: '.dmg', size: 1 },
+  assert.deepEqual(mainAssets(multi), [
+    { platform: 'Chrome / Chromium (MV3)', label: '.zip', size: 1 },
     { platform: 'Linux x86_64', label: '.AppImage', size: 3 },
   ]);
 });

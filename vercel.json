@@ -3,6 +3,11 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "framework": null,
+  "redirects": [
+    { "source": "/apps/sonora", "destination": "/", "permanent": false },
+    { "source": "/apps/sonora/", "destination": "/", "permanent": false },
+    { "source": "/apps/sonora/index.html", "destination": "/", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/(.*)",

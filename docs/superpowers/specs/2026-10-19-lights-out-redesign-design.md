@@ -1,5 +1,7 @@
 # nodaysidle-apps redesign: "Lights out"
 
+**Catalog status (2027-01-02):** Sonora is no longer listed. The public catalog is native Linux apps, plus Chrome and web tools. The homepage intro is derived from the visible apps. Mentions of Sonora or macOS below are historical to this 2026-10-19 redesign.
+
 Date: 2026-10-19. Owner: Alan. Builder: Claude on arch.
 Approved mockups: `.superpowers/brainstorm/374613-1792416745/content/homepage-v6.html` (homepage) and `app-page-v1.html` (app page), plus the icon sources in `.superpowers/brainstorm/374613-1792416745/icons-src/`.
 
