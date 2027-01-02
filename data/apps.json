@@ -249,48 +249,51 @@
       "id": "browser-linux",
       "name": "NODAYSIDLE Browser for Linux",
       "slug": "nodaysidle-browser-linux",
-      "version": "v0.10.0",
-      "released": "2026-12-21",
+      "version": "v0.11.0",
+      "released": "2027-01-02",
       "pitch": "A quiet, native browser for Omarchy (Arch, Wayland, Hyprland).",
-      "description": "Qt 6 Quick around a QtWebEngine (Chromium) page, running as a pure Wayland client, with no telemetry. Saved passwords are encrypted on your machine with a key kept in the desktop keyring. Two optional assistants send page text to DeepSeek or TypeSafe only when you press a button, using your own API keys. The Qt and QtWebEngine runtime is not bundled, so the downloads are small.",
+      "description": "Qt 6 Quick around a QtWebEngine (Chromium) page, running as a pure Wayland client, with no telemetry. Saved passwords are encrypted on your machine with a key kept in the desktop keyring. Two optional assistants send page text to DeepSeek or TypeSafe only when you press a button, using your own API keys. Session recovery can restore windows after an interruption. Ctrl+J finds downloads, an optional offline writing check covers English, Italian and Slovenian, and Ctrl+Alt+H opens the current address in Helium. The Qt and QtWebEngine runtime is not bundled, so the downloads are small.",
       "features": [
-        "Tabs restored after a restart and loaded when you first show them, a tab switcher (Ctrl+K), find in page, zoom remembered per site, print to PDF, and a download shelf that asks before saving",
+        "Session recovery restores window order, selected tabs and pins after a restart; if the latest snapshot is damaged, it can fall back to the previous complete session. Tabs load when you first show them. Tab switcher (Ctrl+K), find in page, zoom remembered per site, print to PDF, and a download shelf that asks before saving",
+        "Ctrl+J searches downloads: active transfers and up to 500 approved completions across regular windows and restarts. Missing files are marked. Clearing history leaves files and active transfers alone",
         "More than one window (Ctrl+N): move a tab or open a link in a new one, and get every window back after a restart",
         "Link hints (Alt+F): type a short label to click any link or control from the keyboard",
         "Private window (Ctrl+Shift+N) that keeps cookies and site storage in memory and records no history",
         "HTTPS-only, tracking-parameter stripping and Global Privacy Control, all on by default and switchable in Settings",
-        "Password vault (AES-256-GCM, key in the desktop keyring) that fills only the field you click or type in, on the site it was saved for, never over plain http except on your own machine; includes a password generator",
-        "Import bookmarks and history from Chromium- and Firefox-family browsers, and passwords from the Chromium family or a CSV export",
-        "Built-in ad and tracker blocker that also hides page elements, with public filter lists you can turn on in Settings, your own lists from a folder, and a per-site pause from the security badge",
+        "Password vault (AES-256-GCM, key in the desktop keyring) that fills only the field you click or type in, on the site it was saved for, never over plain http except on your own machine; includes a password generator. Turn off Built-in password manager to stop saving and filling without deleting stored logins",
+        "Import bookmarks and history from Chromium- and Firefox-family browsers, and passwords from the Chromium family or a CSV export. Import passwords CSV (Ctrl+Shift+K) reports imported, duplicate and failed rows separately",
+        "Built-in ad and tracker blocker that also hides page elements, with public filter lists you can turn on in Settings, your own lists from a folder, and a per-site pause from the security badge. The native blocker skips regex filters",
+        "Optional offline writing check: enable Check grammar locally in Settings for English, Italian or Slovenian; Alt+Shift+G opens suggestions. Password fields are excluded, and private sessions start with checking off",
+        "Ctrl+Alt+H, or Open in Helium on a page or link, opens that URL in Helium. Handoff is disabled in private windows. Check the URL for private tokens first",
         "DevTools for the current tab (F12 or Ctrl+Shift+I), and web notifications shown by the desktop",
         "Ask this page (DeepSeek) and Scam check (TypeSafe), each with your own key, sending nothing until you ask",
-        "Colors follow the current Omarchy theme live; corner radius follows Hyprland's decoration:rounding"
+        "Colors follow the current Omarchy theme live; Follow Omarchy also adapts websites and loading backgrounds to the desktop theme, with a per-host exception (Ctrl+Alt+D). Corner radius follows Hyprland's decoration:rounding"
       ],
       "platforms": [
         "Linux x86_64 (Arch / Wayland / Hyprland)"
       ],
       "licence": "MIT",
       "repo": "https://github.com/nodaysidle/nodaysidle-browser-linux",
-      "release": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.10.0",
+      "release": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/tag/v0.11.0",
       "notes": {
-        "linux": "Install the Arch package with sudo pacman -U nodaysidle-browser-0.10.0-1-x86_64.pkg.tar.zst so it shows in the Omarchy launcher, or extract the tarball (binary, launcher entry, icon, fish completions). Both need qt6-base, qt6-declarative, qt6-webengine, qt6-wayland, openssl and libsecret, plus a Secret Service keyring such as gnome-keyring for saved passwords."
+        "linux": "Install the Arch package with sudo pacman -U nodaysidle-browser-0.11.0-1-x86_64.pkg.tar.zst so it shows in the Omarchy launcher, or extract the tarball (binary, launcher entry, icon, fish completions). Both need qt6-base, qt6-declarative, qt6-webengine, qt6-wayland, openssl and libsecret, plus a Secret Service keyring such as gnome-keyring for saved passwords."
       },
       "downloads": [
         {
           "label": ".pkg.tar.zst",
           "platform": "Linux x86_64",
-          "filename": "nodaysidle-browser-0.10.0-1-x86_64.pkg.tar.zst",
-          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.10.0/nodaysidle-browser-0.10.0-1-x86_64.pkg.tar.zst",
-          "size": 534775,
-          "sha256": "c1a43dcd6d513e185771bb4d6affb6a83f14c19cf2bd444bc157453b1a00152e"
+          "filename": "nodaysidle-browser-0.11.0-1-x86_64.pkg.tar.zst",
+          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.11.0/nodaysidle-browser-0.11.0-1-x86_64.pkg.tar.zst",
+          "size": 1286250,
+          "sha256": "694656060c8158f3b95217a8d6c3c8ad1eed0a56eb8f7c5ea3b6f8080edd9915"
         },
         {
           "label": ".tar.gz",
           "platform": "Linux x86_64",
-          "filename": "nodaysidle-browser-0.10.0-linux-x86_64.tar.gz",
-          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.10.0/nodaysidle-browser-0.10.0-linux-x86_64.tar.gz",
-          "size": 528408,
-          "sha256": "e197fa6754aa4f5b02692d1145fd815ea151ffc7250ec67ad11ef496046ef1c1"
+          "filename": "nodaysidle-browser-0.11.0-linux-x86_64.tar.gz",
+          "url": "https://github.com/nodaysidle/nodaysidle-browser-linux/releases/download/v0.11.0/nodaysidle-browser-0.11.0-linux-x86_64.tar.gz",
+          "size": 1284853,
+          "sha256": "6772cf11f1c909a91244a4c4248b36d69de94a0d3a58761fb06605cc29ec7a16"
         }
       ],
       "kind": "download",
