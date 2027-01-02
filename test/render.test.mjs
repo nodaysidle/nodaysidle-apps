@@ -22,12 +22,16 @@ const kurek = {
   downloads: [{ label: '.tar.gz', platform: 'Linux x86_64 (Arch / Hyprland)', filename: 'k.tar.gz', url: 'https://github.com/x/k.tar.gz', size: 3623852 }],
 };
 
-const sonora = {
-  ...kurek, id: 'sonora', name: 'Sonora', version: 'v0.1.2', released: '2026-10-16', showFrom: '2026-10-16T17:30:00+02:00',
-  release: 'https://github.com/nodaysidle/nodaysidle-sonora/releases/tag/v0.1.2',
+const macosApp = {
+  ...kurek, id: 'macos-app', name: 'Mac App', version: 'v0.1.2', released: '2026-10-16', showFrom: '2026-10-16T17:30:00+02:00',
   platforms: ['macOS Apple Silicon', 'Linux x86_64'],
+};
+
+const multi = {
+  ...kurek, id: 'multi', name: 'Multi', version: 'v0.1.2', released: '2026-10-16', showFrom: '2026-10-16T17:30:00+02:00',
+  platforms: ['Linux x86_64', 'Chrome / Chromium (MV3)'],
   downloads: [
-    { label: '.dmg', platform: 'macOS Apple Silicon', filename: 's.dmg', url: 'https://github.com/x/s.dmg', size: 16315230 },
+    { label: '.zip', platform: 'Chrome / Chromium (MV3)', filename: 's.zip', url: 'https://github.com/x/s.zip', size: 16315230 },
     { label: '.AppImage', platform: 'Linux x86_64', filename: 's.AppImage', url: 'https://github.com/x/s.AppImage', size: 94943736, sha256: 'abc123' },
     { label: '.deb', platform: 'Linux x86_64', filename: 's.deb', url: 'https://github.com/x/s.deb', size: 17124308 },
   ],
@@ -48,14 +52,18 @@ test('numberWord spells small counts', () => {
 });
 
 test('home headline counts visible apps', () => {
-  const html = renderHome(site, [f1, sonora, kurek]);
+  const html = renderHome(site, [f1, multi, kurek]);
   assert.match(html, /Lights out\./);
   assert.match(html, /Three apps shipped\./);
 });
 
 test('home subtext lists platforms of visible apps', () => {
-  assert.match(renderHome(site, [sonora, chrome]), /Native apps for macOS, Linux and Chrome\./);
-  assert.match(renderHome(site, [f1, sonora, chrome]), /Native apps for macOS, Linux, Chrome and the web\./);
+  assert.match(renderHome(site, [macosApp, chrome]), /Native apps for macOS, Linux and Chrome\./);
+  assert.match(renderHome(site, [f1, macosApp, chrome]), /Native apps for macOS, Linux, Chrome and the web\./);
+  assert.match(
+    renderHome(site, [f1, kurek, chrome]),
+    /Native Linux apps, plus Chrome and web tools\. Built by one studio, released on a schedule, one after another\./
+  );
 });
 
 test('home lists apps newest first with web label', () => {
@@ -72,7 +80,7 @@ test('home links each icon to /apps/<id>/', () => {
 });
 
 test('download button text', () => {
-  const html = renderAppPage(site, kurek, 0, [kurek, sonora]);
+  const html = renderAppPage(site, kurek, 0, [kurek, multi]);
   assert.match(html, /<a class="btn" href="https:\/\/github\.com\/nodaysidle\/kureksistant\/releases\/tag\/v0\.2\.1">Download v0\.2\.1 on GitHub<\/a>/);
 });
 
@@ -83,15 +91,15 @@ test('web button text', () => {
 });
 
 test('spec row lists one size per platform', () => {
-  const html = renderAppPage(site, sonora, 0, [sonora]);
-  assert.match(html, /\.dmg 15\.6 MB/);
+  const html = renderAppPage(site, multi, 0, [multi]);
+  assert.match(html, /\.zip 15\.6 MB/);
   assert.match(html, /\.AppImage 90\.5 MB/);
   assert.doesNotMatch(html, /\.deb 16/);
 });
 
 test('next wraps from last to first', () => {
-  const html = renderAppPage(site, kurek, 1, [sonora, kurek]);
-  assert.match(html, /<a class="next" href="\/apps\/sonora\/"/);
+  const html = renderAppPage(site, kurek, 1, [multi, kurek]);
+  assert.match(html, /<a class="next" href="\/apps\/multi\/"/);
 });
 
 test('single app has no next link', () => {
@@ -110,13 +118,13 @@ test('escapes html in names and attributes', () => {
 });
 
 test('no em dash in rendered pages', () => {
-  const all = [f1, sonora, kurek];
+  const all = [f1, multi, kurek];
   const pages = [renderHome(site, all), ...all.map((a, i) => renderAppPage(site, a, i, all))];
   for (const html of pages) assert.ok(!html.includes('—'));
 });
 
 test('verify section lists sha256 per file', () => {
-  const html = renderAppPage(site, sonora, 0, [sonora]);
+  const html = renderAppPage(site, multi, 0, [multi]);
   assert.match(html, /<details class="verify">/);
   assert.match(html, /abc123/);
   assert.match(html, /s\.AppImage/);
@@ -153,7 +161,7 @@ test('no demo without media', () => {
 
 test('a download from an older release gets its own link', () => {
   const cascade = {
-    ...sonora, id: 'cascade', name: 'Cascade', version: 'v3.1.1',
+    ...multi, id: 'cascade', name: 'Cascade', version: 'v3.1.1',
     release: 'https://github.com/nodaysidle/nodaysidle-cascade-v3/releases/tag/v3.1.1',
     downloads: [
       { label: '.dmg', platform: 'macOS Apple Silicon', filename: 'c.dmg', url: 'https://github.com/x/c.dmg', size: 1, version: 'v3.1.0', release: 'https://github.com/nodaysidle/nodaysidle-cascade-v3/releases/tag/v3.1.0' },

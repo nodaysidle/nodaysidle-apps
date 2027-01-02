@@ -2,7 +2,7 @@
 
 The home of every NODAYSIDLE app: **https://nodaysidle-apps.vercel.app**
 
-One page lists the apps, newest first, as greyscale icons that light up on hover. Each app has its own page with the pitch, what it does, the version, a button to the GitHub release page (or "Open the app" for web apps), checksums and a demo.
+The catalog lists native Linux apps, a Chrome extension, and web tools. One page lists the apps, newest first, as greyscale icons that light up on hover. Each app has its own page with the pitch, what it does, the version, a button to the GitHub release page (or "Open the app" for web apps), checksums and a demo. Kurek is source available under CC BY-NC 4.0.
 
 Static HTML, CSS and a few lines of JavaScript. No framework, no runtime dependencies, no analytics, no tracking.
 

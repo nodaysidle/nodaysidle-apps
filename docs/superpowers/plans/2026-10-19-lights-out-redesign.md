@@ -1,5 +1,7 @@
 # Lights out redesign Implementation Plan
 
+**Catalog status (2027-01-02):** Sonora is no longer listed. The public catalog is native Linux apps, plus Chrome and web tools. Mentions of Sonora or macOS below are historical to this 2026-10-19 plan.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Rebuild nodaysidle-apps.vercel.app as the "Lights out" homepage (8 greyscale app icons, newest first) plus one page per app, generated statically from `data/apps.json`.
